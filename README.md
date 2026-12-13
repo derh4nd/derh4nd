@@ -20,6 +20,13 @@ Siber güvenlik ve yazılım çözümleri · Türkiye
 | **Web & SaaS** | QR menü, otel yönetimi, ERP ve işletme panelleri |
 | **Otomasyon** | Sunucu izleme, uptime alarmları, WhatsApp bildirim entegrasyonları |
 
+## 📂 Açık projeler
+
+| Proje | Açıklama |
+|---|---|
+| [server-hardening](https://github.com/derh4nd/server-hardening) | Linux/Nginx sunucu sertleştirme rehberi ve dış denetim betiği |
+| [dijital-kartvizit](https://github.com/derh4nd/dijital-kartvizit) | Tek dosyalık, mobil öncelikli dijital kartvizit · [canlı](https://www.derh4nd.com/kart) |
+
 ## 🧰 Teknolojiler
 
 `Linux` `Nginx` `Node.js` `Next.js` `Python` `Docker` `PM2` `Cloudflare` `WireGuard`
